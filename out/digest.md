@@ -1,288 +1,288 @@
-# 新岗位摘要 · 2026-12-17 23:37 UTC
+# 新岗位摘要 · 2026-12-18 23:41 UTC
 
-抓取公司 2304 家 · 在招岗位 99503 个 · 本次新入库 4428 个 · 下架 5540 个
-过去 24 小时发布 4674 个，其中美国 1656 个，命中岗位家族 **360** 个
+抓取公司 2304 家 · 在招岗位 101051 个 · 本次新入库 5629 个 · 下架 5212 个
+过去 24 小时发布 5405 个，其中美国 2061 个，命中岗位家族 **440** 个
 共享索引模式 —— 个人偏好（家族 / 级别 / 州）由应用层在读取时过滤
 
 ## 命中岗位家族（优先看这些）
 
-- **Business Development Representative – Data Foundation (New York)** · Salesforce · NY · `account_executive`  
-  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Business-Development-Representative---Data-Foundation--New-York-_JR370650-1
-- **Software Engineering SMTS – Site Reliability Engineering (Data Infrastructure)** · Salesforce · CA · `software_engineer,devops_sre`  
-  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR363304-1
-- **Sr. Account Executive, Enterprise Sales** · Salesforce · Remote · `account_executive`  
-  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Taiwan---Remote/Named-Account-Executive_JR317761
-- **Credit Risk Underwriter** · Fiserv · FL · `risk_modeling`  
-  https://fiserv.wd5.myworkdayjobs.com/EXT/job/Coral-Springs-Florida/Credit-Risk-Underwriter_R-10407538
-- **Technical Program Manager** · Fiserv · NJ · `technical_program_manager`  
-  https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Technical-Program-Manager_R-10408240-1
-- **Inside Sales Executive** · Fiserv · GA · `account_executive`  
-  https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Inside-Sales-Executive_R-10409166
-- **Account Manager** · Fiserv · GA · `customer_success`  
-  https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Account-Manager_R-10408649
-- **System Test Engineer Senior** · Gdit · Remote · `qa_engineer`  
-  https://gdit.wd5.myworkdayjobs.com/external_career_site/job/Any-Location--Remote/System-Test-Engineer-Senior_RQ233807-1
-- **Business Analyst, Senior** · Gdit · FL · `data_analyst`  
-  https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-FL-MacDill-AFB/Business-Analyst--Senior_RQ234090-1
-- **Hybrid Senior Full Stack Software Engineer** · Gdit · VA · `software_engineer,fullstack_engineer`  
-  https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Arlington/Hybrid-Senior-Full-Stack-Software-Engineer_RQ234068-1
-- **Hybrid Senior Full Stack Software Engineer** · Gdit · NC · `software_engineer,fullstack_engineer`  
-  https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-NC-Fort-Bragg/Hybrid-Senior-Full-Stack-Software-Engineer_RQ234069-1
-- **Quality Data Analyst** · Gdit · VA · `data_analyst`  
-  https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Reston/Quality-Data-Analyst_RQ234012
-- **Deputy Program Manager** · Gdit · MD · `technical_program_manager`  
-  https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-MD-Windsor-Mill/Deputy-Program-Manager_RQ233994-1
-- **Full-stack Engineer 4** · Capitalone · VA · `fullstack_engineer`  
-  https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007606-2
-- **Full Stack Engineer 4, Enterprise CI/CD (AWS, Python, Groovy)** · Capitalone · TX · `fullstack_engineer`  
-  https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4--Enterprise-CI-CD--AWS--Python--Groovy-_R1001453-1
+- **Sr. Product Manager (Bank & Investor Partnerships)** · Achieve · Remote · `product_manager`  
+  https://jobs.smartrecruiters.com/Achieve1/3743990017548716
+- **Sr. Product Manager (Bank & Investor Partnerships)** · Achieve · CA · `product_manager`  
+  https://jobs.smartrecruiters.com/Achieve1/3743990017548676
+- **Senior Software Engineer, Fault Tolerant Quantum Computing** · NVIDIA · Remote · `software_engineer`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Software-Engineer--Fault-Tolerant-Quantum-Computing_JR2032022
+- **Senior Physical AI Data Engineer** · NVIDIA · CA · `data_engineer`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Physical-AI-Data-Engineer_JR2032213
+- **Senior Retail and CPG Account Manager** · NVIDIA · Remote · `customer_success`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/UK-Remote/Senior-Retail-and-CPG-Account-Manager_JR2024075
+- **Principal Integration and Test Engineer** · NVIDIA · CA · `qa_engineer`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Principal-Integration-and-Test-Engineer_JR2031089
+- **Senior Software Engineer Data Processing Performance** · NVIDIA · NY · `software_engineer`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NY-New-York/Senior-Software-Engineer-Data-Processing-Performance_JR2031950
+- **Research Scientist, Optics and Photonics - PhD New College Grad 2027** · NVIDIA · CA · `data_scientist,research_scientist_ai`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1
+- **Senior Financial Analyst - DC Power and Green Energy** · NVIDIA · CA · `financial_analyst`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Financial-Analyst---DC-Power-and-Green-Energy_JR2031978
+- **Senior Financial Analyst - DC Networking and Internet** · NVIDIA · CA · `financial_analyst`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Financial-Analyst---DC-Networking-and-Internet_JR2031920
+- **Technical Product Analyst** · NVIDIA · CA · `data_analyst`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Product-Analyst_JR2031571
+- **Senior Software Engineer** · NVIDIA · CA · `software_engineer`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer_JR2032086
+- **Senior Software Engineer, Machine Learning** · NVIDIA · CA · `software_engineer`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--Machine-Learning_JR2031954
+- **Technical Program Manager - Autonomous Vehicles** · NVIDIA · CA · `technical_program_manager`  
+  https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Manager---Autonomous-Vehicles_JR2031696
+- **Systems Engineering Engineer** · Salesforce · CA · `devops_sre`  
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Systems-Engineering-Engineer_JR373283
+- **Forward Deployed Engineer Senior** · Salesforce · CA · `solutions_engineer`  
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Forward-Deployed-Engineer-Senior_JR373270
+- **Software Engineering LMTS** · Salesforce · CA · `software_engineer`  
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-LMTS_JR373317
+- **Enterprise Account Executive** · Salesforce · TX · `account_executive`  
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Enterprise-Account-Executive_JR367488
+- **Analyst, Sales Strategy (AMER)** · Salesforce · VA · `sales_ops`  
+  https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Analyst--Sales-Strategy--AMER-_JR372166
+- **Site Reliability Engineer - GridOS** · Gevernova · Remote · `devops_sre`  
+  https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Site-Reliability-Engineer---GridOS_R5062498-1
+- **Screening Sales Representative - Waxahachie TX** · Abbott · TX · `account_executive`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Dallas/Screening-Sales-Representative---Waxahachie-TX_31167786-1
+- **Sr. Manager, Paid Media & Patient Engagement** · Abbott · CA · `growth_marketing`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Pleasanton/Sr-Manager--Paid-Media---Patient-Engagement_31170009-1
+- **Development Quality Engineer II** · Abbott · TX · `qa_engineer`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Texas---Plano/Development-Quality-Engineer-II_31169965-1
+- **Senior Program Manager, Clinical Data Review (On-site)** · Abbott · MN · `technical_program_manager,clinical_bio`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Minnesota---Maple-Grove/Senior-Program-Manager--Clinical-Data-Review--On-site-_31169791-1
+- **US Commercial Sales Analyst** · Abbott · NJ · `sales_ops`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---New-Jersey---Princeton/US-Commercial-Sales-Analyst_31170084-1
+- **Health Scientist I** · Cni · GA · `clinical_bio`  
+  https://cni.wd503.myworkdayjobs.com/CNI/job/Atlanta-GA/Health-Scientist-I_R9865
+- **Project Manager** · Cni · AL · `technical_program_manager`  
+  https://cni.wd503.myworkdayjobs.com/CNI/job/Huntsville-AL/Project-Manager_R9867
+- **Endpoint Security Engineer - Linux/Unix & Specialized Systems** · Cni · MD · `security_engineer`  
+  https://cni.wd503.myworkdayjobs.com/CNI/job/Bethesda-MD/Endpoint-Security-Engineer---Linux-Unix---Specialized-Systems_R9861
+- **Test Engineer III** · Cni · AL · `qa_engineer`  
+  https://cni.wd503.myworkdayjobs.com/CNI/job/Dothan-AL/Test-Engineer-III_R9860
+- **BI/QlikSense Software Developer** · Cni · MD · `software_engineer`  
+  https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1
+- **Treasury Management Sales Analyst** · Busey · IL · `sales_ops`  
+  https://busey.wd503.myworkdayjobs.com/busey/job/Plainfield-IL---14150-S-US-Route-30/Treasury-Management-Sales-Analyst_JR102769
+- **Internal Auditor** · Busey · IL · `accounting`  
+  https://busey.wd503.myworkdayjobs.com/busey/job/Champaign-IL---115-N-Neil-St/Internal-Auditor_JR102751
+- **Principal Associate, Product Designer** · Capitalone · TX · `product_designer`  
+  https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Principal-Associate--Product-Designer_R1002332
+- **Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX)** · Capitalone · NY · `ml_engineer`  
+  https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1
+- **Senior Business Manager - Talent Acquisition Strategy & Analytics** · Capitalone · VA · `recruiting_hr`  
+  https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Business-Manager---Talent-Acquisition-Strategy---Analytics_R1008003-1
 - **Full Stack Engineer 4 (Java, AWS)** · Capitalone · VA · `fullstack_engineer`  
-  https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Java--AWS-_R1007623-1
-- **Medicare Stars Program Manager** · Baystatehealth · MA · `technical_program_manager`  
-  https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Springfield-Massachusetts/Medicare-Stars-Program-Manager_R46637
-- **Senior Legal Counsel - Employment (North America)** · CD PROJEKT RED · MA · `legal_compliance`  
-  https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167771319
-- **Project Manager** · Turner & Townsend · Remote · `technical_program_manager`  
-  https://jobs.smartrecruiters.com/TurnerTownsend/744000167771139
-- **Lead BI and Analytics Engineer** · AbbVie · IL · `data_analyst`  
-  https://jobs.smartrecruiters.com/AbbVie/3743990017525166
-- **AI - Voice solutions Engineer** · Sutherland · CO · `solutions_engineer`  
-  https://jobs.smartrecruiters.com/Sutherland/744000167769998
-- **Operations Manager, Fulfillment** · Hims And Hers · AZ · `business_operations`  
-  https://jobs.ashbyhq.com/hims-and-hers/52c167b8-83ef-432a-b590-bd19b9054b39
-- **Senior Recruiter, Strategic Recruitment Team (SRT)** · AbbVie · IL · `recruiting_hr`  
-  https://jobs.smartrecruiters.com/AbbVie/3743990017524826
-- **Sr. Staff Software Engineer, Systems Infrastructure** · LinkedIn · CA · `software_engineer`  
-  https://jobs.smartrecruiters.com/LinkedIn3/744000167769227
-- **Affiliate Retail Media Growth Manager** · impact.com · NY/CA/WA/OH · `growth_marketing`  
-  https://job-boards.greenhouse.io/impact/jobs/8721350002
-- **Program Manager, Security GRC** · Anthropic · CA/NY · `technical_program_manager`  
-  https://job-boards.greenhouse.io/anthropic/jobs/5513317008
-- **Senior Software Engineer - Core Retailer Experience ** · Instacart · Remote · `software_engineer`  
-  https://instacart.careers/job/?gh_jid=8499086
-- **Security Software Engineer Technical Lead - Threat Vulnerability Management ** · Roblox · CA · `software_engineer`  
-  https://careers.roblox.com/jobs/8440816?gh_jid=8440816
-- **Senior Product Manager, Ads Ranking** · Reddit · Remote · `product_manager`  
-  https://job-boards.greenhouse.io/reddit/jobs/8316020
-- **Procurement & Contracts Project Manager Support III** · AECOM · CA · `technical_program_manager,supply_chain`  
-  https://jobs.smartrecruiters.com/AECOM2/744000167766529
-- **Program Controller - Construction Management** · Turner & Townsend · Remote · `accounting`  
-  https://jobs.smartrecruiters.com/TurnerTownsend/744000167766209
-- **Sr. Corporate Recruiter** · MSX International · MI · `recruiting_hr`  
-  https://jobs.smartrecruiters.com/MSXInternational/3743990017523796
-- **Product Designer** · Substack · CA · `product_designer`  
-  https://jobs.ashbyhq.com/substack/446dc331-b0d1-4a33-a787-de5dc448fbc8
-- **Senior Fullstack Software Engineer** · Airbnb · CA · `software_engineer,fullstack_engineer`  
-  https://careers.airbnb.com/positions/8495674?gh_jid=8495674
-- **Paralegal, Litigation** · Hims And Hers · Remote · `legal_compliance`  
-  https://jobs.ashbyhq.com/hims-and-hers/ddcb5d9a-ee93-459e-96cc-c9ea14d682bc
-- **SEO Content Writer** · ZoomInfo Technologies LLC · MA · `content_marketing`  
-  https://www.zoominfo.com/careers?gh_jid=8948639002
-- **Controller** · PostHog · Remote · `accounting`  
-  https://jobs.ashbyhq.com/PostHog/1874d678-a9de-4912-a866-9fe42dbecbe3
-- **Senior Kitchen Operations Manager** · Anduril Industries · CA · `business_operations`  
-  https://boards.greenhouse.io/andurilindustries/jobs/5329593007?gh_jid=5329593007
-- **Quality Engineer, Radar Systems** · Anduril Industries · CO · `qa_engineer`  
-  https://boards.greenhouse.io/andurilindustries/jobs/5330591007?gh_jid=5330591007
-- **Senior Product Marketing Engineer, Postgres** · ClickHouse · United States · `product_marketing`  
-  https://jobs.ashbyhq.com/clickhouse/85d9f172-9641-4c5b-93d6-cad36f62e732
-- **  Automotive Field Engineer** · MSX International · NJ · `solutions_engineer`  
-  https://jobs.smartrecruiters.com/MSXInternational/3743990017523436
-- **  Automotive Field Engineer** · MSX International · MI · `solutions_engineer`  
-  https://jobs.smartrecruiters.com/MSXInternational/3743990017523396
-- **Automotive Field Engineer** · MSX International · Remote · `solutions_engineer`  
-  https://jobs.smartrecruiters.com/MSXInternational/3743990017523346
-- **Head of Legal and Privacy (Corporate Counsel)** · Osano · Remote · `legal_compliance`  
-  https://job-boards.greenhouse.io/osano/jobs/5514276008
-- **Study Project Manager II - Oncology** · AbbVie · Remote · `technical_program_manager`  
-  https://jobs.smartrecruiters.com/AbbVie/3743990017523126
-- **Senior Product Marketing Manager, Financial Services** · ClickHouse · United States · `product_marketing`  
-  https://jobs.ashbyhq.com/clickhouse/67fba178-9f96-4dcf-ba3e-9c8d57765f42
-- **Security Engineer** · Block · UT · `security_engineer`  
-  http://block.xyz/careers/jobs/5503646008?gh_jid=5503646008
-- **ERP Systems Engineer III -  REF41296O** · Domino's · MI · `devops_sre`  
-  https://jobs.smartrecruiters.com/Dominos/744000167761860
-- **Account Executive - Secondary Ed. West Coast (USA Remote)** · Turnitin, LLC · Remote · `account_executive`  
-  https://jobs.smartrecruiters.com/TurnitinLLC/744000167762419
-- **Client Platform Engineer** · Gusto, Inc. · CO · `devops_sre`  
-  https://job-boards.greenhouse.io/gusto/jobs/8193619
-- **Jr Customer Success Analyst** · NielsenIQ · DC · `customer_success`  
-  https://jobs.smartrecruiters.com/NielsenIQ/744000167761626
-- **Junior Customer Success Analyst** · NielsenIQ · DC · `customer_success`  
-  https://jobs.smartrecruiters.com/NielsenIQ/744000167762069
-- **Senior Program Manager - Disaster Recovery** · Twilio · Remote · `technical_program_manager`  
-  https://job-boards.greenhouse.io/twilio/jobs/8494787
-- **Account Manager - Secondary Ed. East Coast (USA Remote)** · Turnitin, LLC · Remote · `customer_success`  
-  https://jobs.smartrecruiters.com/TurnitinLLC/744000167761147
-- **Senior Marketing Operations Manager** · Fivetran  · TX · `business_operations`  
-  https://www.fivetran.com/careers/job?gh_jid=8238232003
-- **Cybersecurity Platform Engineer** · Jack Link's Protein Snacks · MN · `devops_sre`  
-  https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000167761239
-- **Creative Services Project Manager** · Jack Link's Protein Snacks · MN · `technical_program_manager`  
-  https://jobs.smartrecruiters.com/JackLinksProteinSnacks/744000167761089
-- **Senior Software Engineer** · Natera · Remote · `software_engineer`  
-  https://job-boards.greenhouse.io/natera/jobs/6261266004
-- **Head of Growth Marketing** · Otter.ai · CA · `growth_marketing`  
-  https://otter.ai/careers?gh_jid=8225344003
-- **Legal Operations and Program Manager** · Mesh · NY · `technical_program_manager`  
-  https://job-boards.greenhouse.io/mesh/jobs/5513097008
+  https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Richmond-VA/Full-Stack-Engineer-4--Java--AWS-_R1002590-1
+- **Principal Associate, Front End Design Systems** · Capitalone · TX · `product_designer`  
+  https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Principal-Associate--Front-End-Design-Systems_R1007663-1
+- **Program Manager- Risk Data (Casual)** · Essentiahealth · MN · `technical_program_manager`  
+  https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Duluth-MN/Program-Manager--Risk-Data--Casual-_R086526
+- **Editorial Assistant (Hybrid) – James Baldwin Review** · Wustl · DC/WA · `content_marketing`  
+  https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Danforth-Campus/Editorial-Assistant--Hybrid----James-Baldwin-Review_JR99368
+- **Treasury Analyst** · Remitly · WA · `financial_analyst`  
+  https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Treasury-Analyst_R_107291
+- **Senior Product Designer, Remitly Card** · Remitly · WA · `product_designer`  
+  https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Product-Designer--Remitly-Card_R_107217
+- **Principal Product Designer, Remitly Card** · Remitly · WA · `product_designer`  
+  https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Principal-Product-Designer--Remitly-Card_R_107219
+- **Fullstack Software Development Engineer II** · Remitly · WA · `fullstack_engineer`  
+  https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Fullstack-Software-Development-Engineer-II_R_107210
+- **Senior Frontend Engineer, Remitly Business** · Remitly · WA · `frontend_engineer`  
+  https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Software-Engineer--Fullstack_R_107202
+- **Senior Fullstack Software Development Engineer, Regional Experience** · Remitly · WA · `fullstack_engineer`  
+  https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Fullstack-Software-Development-Engineer--Regional-Experience_R_107196
+- **Senior Software Engineer, New Markets** · Remitly · WA · `software_engineer`  
+  https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Software-Engineer--New-Markets_R_107195
+- **Sales Account Executive** · Cloudera · Remote · `account_executive`  
+  https://cloudera.wd5.myworkdayjobs.com/External_Career/job/US-Texas-Remote/Sales-Account-Executive_261294
+- **Senior Product Manager** · Marmon · IL · `product_manager`  
+  https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Carol-Stream-IL/Senior-Product-Manager_JR0000047144
+- **Software Engineer - AI** · Marmon · IN · `software_engineer`  
+  https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1
+- **University Recruiter (Early Career)** · Jabil · FL · `recruiting_hr`  
+  https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/University-Recruiter--Early-Career-_J2465574-1
+- **Test Engineering Technician** · Jabil · KY · `qa_engineer`  
+  https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Technician_J2475527
+- **Test Engineering Technician III** · Jabil · KY · `qa_engineer`  
+  https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Florence-KY/Test-Engineering-Technician-III_J2474739
+- **Machinist- Lathe Programmer** · Jabil · NH · `software_engineer`  
+  https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/Lathe-Programmer--Day-Shift_J2473447
+- **Senior Financial Analyst** · Abbott · IL · `financial_analyst`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Illinois---Abbott-Park/Senior-Financial-Analyst_31168990
+- **Senior Data Analyst** · Abbott · TX · `data_analyst`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Texas---Irving/Senior-Data-Analyst_31170019
+- **Project Manager** · Abbott · MA · `technical_program_manager`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Massachusetts---Westford/Project-Manager_31169382
+- **Senior  Finance Analyst** · Abbott · CA · `financial_analyst`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---California---Alameda/Senior--Finance-Analyst_31160946-2
+- **Screening Sales Representative - Knoxville East, TN** · Abbott · TN · `account_executive`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Tennessee---Knoxville/Screening-Sales-Representative---Knoxville-East--TN_31169703-1
+- **Security Automation Engineer** · Abbott · MN · `qa_engineer`  
+  https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States---Minnesota---St-Paul/Security-Automation-Engineer_31168921
+- **Business Law Attorney Manager - San Francisco, CA** · Allstate · CA · `legal_compliance`  
+  https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/San-Francisco---Montgomery-Street/Business-Law-Attorney-Manager---San-Francisco--CA_R38159-1
 
-<details><summary>其余 1296 个美国新岗位</summary>
+<details><summary>其余 1621 个美国新岗位</summary>
 
-- Food & Beverage Management Trainee - 12 Months · AccorHotel · NY — https://jobs.smartrecruiters.com/AccorHotel/744000167771439
-- Senior Director, Solutions Marketing · Salesforce · CA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Director--Solutions-Marketing_JR373101
-- Lead Solution Engineer, ECS, Public Sector · Salesforce · VA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Lead-Solution-Engineer--ECS--Public-Sector_JR371813-1
-- Sr. Engagement Manager · Salesforce · TX — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Austin/Sr-Engagement-Manager_JR372796-1
-- Card Services Collection Agent · Fiserv · GA — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Marietta-Georgia/Card-Services-Collection-Agent_R-10407566
-- Press Helper · Fiserv · TN — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Nashville-Tennessee/Press-Helper_R-10382601
-- Maintenance Technician · Fiserv · VA — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Chesapeake-Virginia/Maintenance-Technician_R-10408584
-- Maintenance Technician · Fiserv · NE — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Omaha-Nebraska/Maintenance-Technician_R-10408640
-- Collections Associate · Fiserv · GA — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Marietta-Georgia/Collections-Associate_R-10405260
-- Collection Representative · Fiserv · GA — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Marietta-Georgia/Collection-Representative_R-10405256
-- Maintenance Technician · Fiserv · IN — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Indianapolis-2307-Indiana/Maintenance-Technician_R-10407663
-- Outside Sales Rep - Chicopee, MA · Fiserv · Remote — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Remote-Massachusetts/Outside-Sales-Rep---Chicopee--MA_R-10407685
-- Portfolio Manager · Fiserv · OH — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Columbus-Ohio/Portfolio-Manager_R-10408241-1
-- Technical Production Control - Sr Professional II · Fiserv · GA — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Alpharetta-Georgia/Technical-Production-Control---Sr-Professional-II_R-10408859
-- Health and Safety Manager (Physical Security) · Fiserv · IN — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Indianapolis-2307-Indiana/Health-and-Safety-Manager--Physical-Security-_R-10408342
-- Application Development – Sr Professional II · Fiserv · NJ — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Berkeley-Heights-New-Jersey/Application-Development---Sr-Professional-II_R-10408714
-- Principal, Strategic Operations · Fiserv · Remote — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Remote-New-Jersey/Principal--Strategic-Operations_R-10408957
-- Windows Lead Engineer · Fiserv · WI — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Milwaukee-Wisconsin/Windows-Lead-Engineer_R-10409188-1
-- Data Analysis – Advisor II · Fiserv · WI — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Milwaukee-Wisconsin/Data-Analysis---Advisor-II_R-10409187-2
-- Project Management - Sr Professional I · Fiserv · NE — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Omaha-Nebraska/Project-Management---Sr-Professional-I_R-10408534
-- Professional Services - Sr Professional II · Fiserv · Remote — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Remote-New-Jersey/Professional-Services---Sr-Professional-II_R-10408721-1
-- Production Lead · Fiserv · IN — https://fiserv.wd5.myworkdayjobs.com/EXT/job/Indianapolis-2307-Indiana/Production-Lead_R-10409165
-- Retail Sales Associate · Puma · AZ — https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Outlet-Phoenix/Retail-Sales-Associate_R39335
-- Patient Service Representative (LPCH) · Saintfrancis · Remote — https://saintfrancis.wd115.myworkdayjobs.com/External/job/Remote---OK/Patient-Service-Representative--LPCH-_JR34498-1
-- Dashboard Developer, Mid-Level · Gdit · IL — https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ234115-1
-- Quality Manager · Gdit · VA — https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Reston/Quality-Manager_RQ234034
-- JMSC-P JLVC Federation Manager I - (Simulations) – Secret Clearance Required · Gdit · HI — https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-HI-Schofield/JMSC-P-JLVC-Federation-Manager-I----Simulations----Secret-Clearance-Required_RQ232853-1
-- Senior Manager, Retail Marketing Lead | Retail Bank · Capitalone · VA — https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Senior-Manager--Retail-Marketing-Lead---Retail-Bank_R1007921-1
-- Full Time Branch Ambassador - Mandeville · Capitalone · LA — https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Mandeville-LA/Full-Time-Branch-Ambassador---Mandeville_R1007832-1
-- Senior Administrative Assistant (Administrative Support Assistant III) · Capitalone · TX — https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Senior-Administrative-Assistant--Administrative-Support-Assistant-III-_R1007861-1
-- iOS / iPadOS Engineering Intern · Monolithicpower · CA — https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190
-- Manager, Go-To-Market (GTM)-2 · Kissusa · NY — https://kissusa.wd12.myworkdayjobs.com/KISS_Careers_External/job/USA-NY-Port-Washington-HQ/Manager--Go-To-Market--GTM--2_R4397
-- Medical Assistant Ambulatory · Brownhealth · RI — https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Medical-Assistant-Ambulatory_JR-112610
-- Central Transport Aide · Brownhealth · RI — https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Central-Transport-Aide_JR-117179-1
-- Inpatient Occupational Therapist · Brownhealth · RI — https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Inpatient-Occupational-Therapist_JR-117790
-- Nuc Med Tech I-PD · Brownhealth · RI — https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Nuc-Med-Tech-I-PD_JR-112151
-- Psychology Advanced Practicum · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Psychology-Advanced-Practicum_R2026109210
-- Zamorano Visiting Student Scientist · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Zamorano-Visiting-Student-Scientist_R2026109245
-- Recruitment Associate · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Recruitment-Associate_R2026108707
-- Meat Processing Technician · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Meat-Processing-Technician_R2026108923
-- Coordinator, Private Loans and Title IV Compliance · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Coordinator--Private-Loans-and-Title-IV-Compliance_R2026108803
-- HDFS - FRC Guest Supervisor · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/HDFS---FRC-Guest-Supervisor_R2026109120
-- Administrative Assistant · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Administrative-Assistant_R2026108874
-- Fabrication Labs Coordinator · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Fabrication-Labs-Coordinator_R2026108883
-- RamCorps Horticulture and Garden Based Learning Coordinator, Garfield County · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Rifle-CO/RamCorps-Horticulture-and-Garden-Based-Learning-Coordinator--Garfield-County_R2026109213
-- RamCorps Natural Areas Technician · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Loveland-CO/RamCorps-Natural-Areas-Technician_R2026109214-1
-- Temporary Administrative Support · Csusystem · CO — https://csusystem.wd12.myworkdayjobs.com/fortcollins_careers/job/Fort-Collins-CO/Temporary-Administrative-Support_R2026109122
-- Patient Eligibility tech · Syneoshealth · FL — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-FL-Miami/Patient-Eligibility-tech_25115702
-- Executive Assistant to C-Level · Syneoshealth · NC — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NC-Morrisville/Executive-Assistant-to-C-Level_25114721
-- Flow Cytometrist I - Princeton, NJ - 100% Onsite | Full-Time Lab-Based Role · Syneoshealth · NJ — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NJ-Princeton/Clinical-Research---Flow-Cytometrist-1_25108520
-- Sponsor Dedicated CRA I/CRA II - Home Based ITA · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/ITA-Remote/Sponsor-Dedicated-CRA-II---Home-Based-ITA_25115821
-- Per Diem Research Nurse (Adult) Ammanford, Wales UK · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/GBR-Remote/Per-Diem-Research-Nurse--Adult--Ammanford--Wales-UK_25114940
-- Sponsor dedicated Lead CRA (Sr CRA II) - Home Based ITA · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/ITA-Remote/Sponsor-dedicated-Lead-CRA--Sr-CRA-II----Home-Based-ITA_25115868
-- Ervaren CRA Nederland (FSP-model) · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/NLD-Remote/Ervaren-CRA-Nederland--FSP-model-_25115858
-- Sponsor Dedicated Site Activation Specialist II/Sr SAS - Hybrid Based Israel · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/ISR-Remote/Sponsor-Dedicated-Site-Activation-Specialist-II-Sr-SAS---Hybrid-Based-Israel_25115704
-- Sr. CRA - Sponsor dedicated - Hungary · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/HUN-Remote/Sr-CRA---Sponsor-dedicated---Hungary_25115748
-- Global Feasibility Lead, based in Serbia · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/SRB-Remote/Global-Feasibility-Lead--based-in-Serbia_25114365
-- CRA I · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/GRC-Remote/CRA-I_25115656
-- Contracts Coordinator · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/GRC-Remote/Contracts-Coordinator_25115711-1
-- Medical Director Ophthalmo (US Based Only - Board-certified in Ophthalmologyis required) · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NM-Remote/Medical-Director-Ophthalmo--US-Based-Only---Board-certified-in-Ophthalmologyis-required-_25113154-1
-- Central Monitor II- FSP · Syneoshealth · Remote — https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/AUS-Remote/Central-Monitor-II--FSP_25115715
-- Radiology Tech Assistant · Baystatehealth · MA — https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Palmer-Massachusetts/Radiology-Tech-Assistant_R46318
-- Baystate Noble RN Emergency Department 24 hours · Baystatehealth · MA — https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Westfield-Massachusetts/Baystate-Noble-RN-Emergency-Department-24-hours_R46892-1
-- Registered Nurse Rapid Response Team · Baystatehealth · MA — https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Springfield-Massachusetts/Registered-Nurse-Rapid-Response-Team_R44385-1
-- Nuclear Medical Technologist · Baystatehealth · MA — https://baystatehealth.wd12.myworkdayjobs.com/External_Careers/job/Springfield-Massachusetts/Nuclear-Medical-Technologist_R43610-1
-- Director of Care Management · Adventhealth · NC — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-PORT-CHARLOTTE/Director-of-Care-Management_R-0422342
-- Radiologic Technologist · Adventhealth · TX — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-CENTRAL-TEXAS/Radiologic-Technologist_R-0422507
-- Walker County EMS Event - EMT/Paramedics · Adventhealth · WA — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-REDMOND/Walker-County-EMS-Event_R-0418607
-- Nurse Manager, Operating Room · Adventhealth · WA — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-REDMOND/Nurse-Mgr--Operating-Room-Exempt_R-0402049-1
-- Radiology Tech · Adventhealth · IN — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/01-IN-AH-INNOVATION-TOWER/Xray-Technologist-Part-Time--Days-_R-0416926-1
-- RN ICU Medical Day Shift · Adventhealth · WA — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-REDMOND/RN-ICU-Medical-Day-Shift_R-0411884
-- Consumer Access Specialist Call Center Representative · Adventhealth · FL — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-TAMPA/Consumer-Access-Specialist-Call-Center-Representative_R-0411182
-- StaffFlex Contract ED RN Nights $66.50/hr. + Shift Diff · Adventhealth · FL — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-TAMPA/StaffFlex-Contract-ED-RN-Nights--6650-hr---Shift-Diff_R-0389287-1
-- Facilities Manager · Adventhealth · WA — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-REDMOND/Facilities-Manager_R-0421371
-- Medical Front Office Assistant · Adventhealth · FL — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/AH-TAMPA-MEDICAL-ARTS-CENTER/Medical-Front-Office-Assistant_R-0409016
-- Monitor Technician Nights · Adventhealth · FL — https://adventhealth.wd12.myworkdayjobs.com/AH_External_Career_Site/job/ADVENTHEALTH-TAMPA/Monitor-Technician-Nights_R-0419037-2
-- Greenskeeper-3 · Arcis · CA — https://arcis.wd12.myworkdayjobs.com/extNa/job/The-Oaks-Club-at-Valencia---Valencia-CA/Greenskeeper-3_R17857
-- Racquet Professional · Arcis · GA — https://arcis.wd12.myworkdayjobs.com/extNa/job/The-Manor-Golf--Country-Club---Milton-GA/Tennis-Professional_R11949
-- Outside Service Attendant · Arcis · AZ — https://arcis.wd12.myworkdayjobs.com/extNa/job/McDowell-Mountain-Golf-Club---Scottsdale-AZ/Outside-Service-Attendant_R17844
-- Retail Sales Associate · Arcis · AZ — https://arcis.wd12.myworkdayjobs.com/extNa/job/The-Stone-Canyon-Club---Oro-Valley-AZ/Retail-Sales-Associate_R17839
-- Superintendent · Arcis · TX — https://arcis.wd12.myworkdayjobs.com/extNa/job/The-Golf-Club-at-Fossil-Creek---Fort-Worth-TX/Superintendent_R17854
-- busser · Arcis · TX — https://arcis.wd12.myworkdayjobs.com/extNa/job/The-Woodlands-Country-Club-Player-Course---The-Woodlands-TX/busser_R17848-1
-- F&B supervisor · Arcis · TX — https://arcis.wd12.myworkdayjobs.com/extNa/job/The-Woodlands-Country-Club-Player-Course---The-Woodlands-TX/F-B-supervisor_R17841
-- Server Trainer · Arcis · WA — https://arcis.wd12.myworkdayjobs.com/extNa/job/The-Club-at-Snoqualmie-Ridge---Snoqualmie-WA/Server-Trainer_R17828
-- Snack Shed · Arcis · MD — https://arcis.wd12.myworkdayjobs.com/extNa/job/Montgomery-Country-Club---Laytonsville-MD/Snack-Shed_R14647
-- Cook - part time-1 · Arcis · CA — https://arcis.wd12.myworkdayjobs.com/extNa/job/Tijeras-Creek-Golf-Club---Rancho-Santa-Margarita-CA/Cook---part-time-1_R14639
-- School Nurse (RN) · KIPP · NJ — https://jobs.smartrecruiters.com/KIPP/744000167771359
-- Job Coach - Part-Time · Dungarvin · OR — https://jobs.smartrecruiters.com/Dungarvin/744000167771248
-- Senior Narrative Producer · CD PROJEKT RED · MA — https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167771189
-- Janitorial Maintenance · Pilot Company · WI — https://jobs.smartrecruiters.com/PilotCompany/744000167771099
-- Senior Structural Analyst, Thruster Components  · True Anomaly · CO/CA — https://job-boards.greenhouse.io/trueanomalyinc/jobs/5330617007
-- SY 26/27 High School Math Teacher · KIPP · MO — https://jobs.smartrecruiters.com/KIPP/744000167770864
-- Senior Principal Pathologist · AbbVie · IL — https://jobs.smartrecruiters.com/AbbVie/3743990017525216
-- CNC Machinist (Starlink) - 2nd Shift, Level 4/5 · SpaceX · WA — https://boards.greenhouse.io/spacex/jobs/8989367002?gh_jid=8989367002
-- Veterinary Nursing Manager - Bel Air, MD · Veterinary Emergency Group (VEG) · MD — https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6296343004?gh_jid=6296343004
-- Specialty Representative II, Neuroscience · AbbVie · Remote — https://jobs.smartrecruiters.com/AbbVie/3743990017524818
-- AI Data Partnerships · Benchling · CA — https://jobs.ashbyhq.com/benchling/9237ae3a-a25e-443b-b4f4-d40c40d6cb78
-- Senior Manager, Program Management - Global Event & Broadcast Production · Riot Games · CA — https://www.riotgames.com/en/work-with-us/job/8488312?gh_jid=8488312
-- Senior Program and Project Lead, Diagnostics and Devices · Hims And Hers · Remote — https://jobs.ashbyhq.com/hims-and-hers/76cf0b70-8c1d-4cca-8793-2e15c843641a
-- Veterinary Scribe - Arrowhead, AZ · Veterinary Emergency Group (VEG) · AZ — https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6282458004?gh_jid=6282458004
-- Primary Care Nurse Practitioner or Physician Assistant  (Adults 14+) - Sign-on Bonus Available, 4 days in clinic, 1 day remote · One Medical · CA — http://www.onemedical.com/careers/all-departments/8499870?gh_jid=8499870
-- Expert Environment Artist · CD PROJEKT RED · MA — https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167770259
-- Retail General Manager, Studio City · Vuori, Inc · CA — https://jobs.smartrecruiters.com/VuoriInc/744000167770089
-- QA Lead · CD PROJEKT RED · MA — https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167770059
-- Thermal Analyst III, Thruster Components · True Anomaly · CO — https://job-boards.greenhouse.io/trueanomalyinc/jobs/5330621007
-- Onboarding Consultant I, SMB MLO (Spanish) · Toast · Remote — https://careers.toasttab.com/jobs?gh_jid=8486316
-- Senior Network Reliability Engineer - Physical · Roblox · CA — https://careers.roblox.com/jobs/8440680?gh_jid=8440680
-- Customer Growth Specialist · Boulevard · Remote — https://job-boards.greenhouse.io/boulevard/jobs/4737309006
-- Dietary Aide - Skilled Nursing Facility Part Time AM · Senior Lifestyle · IL — https://jobs.smartrecruiters.com/SeniorLifestyle1/744000167769759
-- Director, Data Science · Calm.com · Remote — https://job-boards.greenhouse.io/calm/jobs/8991285002
-- Housekeeper FT Evenings  · Senior Lifestyle · IL — https://jobs.smartrecruiters.com/SeniorLifestyle1/744000167769709
--  Senior IT Endpoint Engineer  · Riot Games · CA — https://www.riotgames.com/en/work-with-us/job/8488316?gh_jid=8488316
-- Cook IV - Addison by William Bradley · AccorHotel · CA — https://jobs.smartrecruiters.com/AccorHotel/744000167769569
-- HR Generalist · CD PROJEKT RED · MA — https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167769529
-- Senior Director, Revenue Enablement · Affirm · Remote — https://job-boards.greenhouse.io/affirm/jobs/8238129003
-- Maintenance Scheduler · LLNL · CA — https://jobs.smartrecruiters.com/LLNL/3743990017524866
-- Cook III - Addison by William Bradley · AccorHotel · CA — https://jobs.smartrecruiters.com/AccorHotel/744000167769359
-- Office Manager · AfterQuery · CA — https://jobs.ashbyhq.com/AfterQuery/04d8eafc-19a4-484d-804d-1d93a9352d91
-- Manager Analytics - Oncology · AbbVie · IL — https://jobs.smartrecruiters.com/AbbVie/3743990017524646
-- Manager, Customer Growth · Boulevard · Remote — https://job-boards.greenhouse.io/boulevard/jobs/4737238006
-- Senior Gameplay Designer  · CD PROJEKT RED · Remote — https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167768899
-- Robot Delivery Technician  · Cocodelivery · CA — https://jobs.ashbyhq.com/cocodelivery/6f80c144-e0b5-4b3f-8cd6-fa6d27d30499
-- HR Business System Analyst · Western Digital · CA — https://jobs.smartrecruiters.com/WesternDigital/744000167768879
-- Physical Security Technology Manager (Genetec) · SpaceX · CA — https://boards.greenhouse.io/spacex/jobs/8988628002?gh_jid=8988628002
-- Physical Security Technology Manager (Genetec) · SpaceX · TX — https://boards.greenhouse.io/spacex/jobs/8988592002?gh_jid=8988592002
-- Shuttle Driver (Calgary International Airport) · SIXT · CA — https://jobs.smartrecruiters.com/SIXT/744000167768729
-- PeopleX Operations Specialist · Robinhood · IL/CA/NY — https://boards.greenhouse.io/robinhood/jobs/8430344?t=gh_src=&gh_jid=8430344
-- Senior Shelter Veterinarian (2293) - Animal Care and Control, Office of the City Administrator · City and County of San Francisco · CA — https://jobs.smartrecruiters.com/CityAndCountyOfSanFrancisco1/3743990017524616
-- Senior Administrative Assistant · AbbVie · IL — https://jobs.smartrecruiters.com/AbbVie/3743990017524576
-- Senior Lighting Artist  · CD PROJEKT RED · MA — https://jobs.smartrecruiters.com/CDPROJEKTRED/744000167768159
-- Senior Manager, US Policy · Coinbase · Remote — https://www.coinbase.com/careers/positions/8485330?gh_jid=8485330
-- Parts Counterperson - Audi Glenwood Springs  · Sonic Automotive · CO — https://jobs.smartrecruiters.com/SonicAutomotive/744000167766702
-- Fleet Supervisor · 8fleet Inc · MI — https://jobs.ashbyhq.com/8fleet-inc/e80f6f91-9fd2-4196-9311-76c384f1db7e
-- Per Diem Primary Care Nurse Practitioner or Physician Assistant (Casual Employee) · One Medical · CA — http://www.onemedical.com/careers/all-departments/8498004?gh_jid=8498004
-- Associate Director - Cost Manager / Quantity Surveyor – Construction Management · Turner & Townsend · CO — https://jobs.smartrecruiters.com/TurnerTownsend/744000167767099
-- Veterinary Customer Service Representative · Alliance Animal Health · SC — https://jobs.smartrecruiters.com/AllianceAnimalHealth/744000167765910
-- Deli Production Team Member · Pilot Company · CA — https://jobs.smartrecruiters.com/PilotCompany/744000167766251
-- Global DSP Partnership Lead, Programmatic Demand · Teads · NY — https://job-boards.eu.greenhouse.io/teads1/jobs/5083407101
-- Pastry Cook III · AccorHotel · IL — https://jobs.smartrecruiters.com/AccorHotel/744000167766908
-- Chemist I - GCMS (Su-Th, 2pm -11pm) Eurofins Environment Testing Southwest, Calscience, Tustin, CA · Eurofins · CA — https://jobs.smartrecruiters.com/Eurofins/744000167766859
-- Senior Manager, Home Services RN · WelbeHealth · NJ — https://job-boards.greenhouse.io/welbehealth/jobs/8991803002
-- Consignment Outbound Operations · Poshmark · PA — https://jobs.ashbyhq.com/poshmark/d0574155-57c1-4d64-8ee3-12ced46cdec3
-- Rental Coordinator · EquipmentShare · ND — https://www.equipmentshare.com/careers/openings/?gh_jid=8499330
-- Pediatric Clinical Quality Supervisor · Lyra Health · United States — https://jobs.lever.co/lyrahealth/312f5819-dedd-4ac8-9f32-2704cb9b12cf
-- Membership Sales Advisor, Edgewater Miami · Equinox · FL — https://jobs.smartrecruiters.com/Equinox/744000167766659
-- Molecular Technologist I - Austin, TX · Natera · TX — https://job-boards.greenhouse.io/natera/jobs/6296579004
-- Commercial Director · AECOM · CA — https://jobs.smartrecruiters.com/AECOM2/744000167765970
-- Debt Consultant · Achieve · Remote — https://jobs.smartrecruiters.com/Achieve1/3743990017523994
-- Manufacturing Engineer - Electrical Assemblies · Apptronik · TX — https://boards.greenhouse.io/apptronik/jobs/6299367004?gh_jid=6299367004
-- Planner / Scheduler - Energy · Turner & Townsend · TX — https://jobs.smartrecruiters.com/TurnerTownsend/744000167765919
+- Partner Manager, AI Infrastructure Ecosystem · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Partner-Manager--AI-Infrastructure-Ecosystem_JR2030682
+- Senior Manager, Developer Technology – Distributed Systems Infrastructure · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Developer-Technology---Distributed-Systems-Infrastructure_JR2031597
+- Senior Technical Marketing Engineer, Enterprise Platform · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Technical-Marketing-Engineer--Enterprise-Platform_JR2025340
+- Senior Manager, PR - Corporate Communications · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--PR---Corporate-Communications_JR2032151
+- Technical Program Management Intern, Nemotron - Summer 2027 · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578
+- Senior Developer Relations Manager, Data Platforms · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Developer-Relations-Manager--Data-Platforms_JR2032173
+- Executive Administrative Assistant · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Executive-Administrative-Assistant_JR2032181
+- Senior Manager, Boards and Systems Supply Planning · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Boards-and-Systems-Supply-Planning_JR2032068
+- Senior Cyber Security Analyst, Identity Governance · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Cyber-Security-Analyst--Identity-Governance_JR2031488
+- Senior AI Workflow Engineer · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-AI-Workflow-Engineer_JR2031600
+- Engineering Manager, LLM Performance · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Engineering-Manager--LLM-Performance_JR2031685
+- Senior DL Algorithms Engineer · NVIDIA · CA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-DL-Algorithms-Engineer_JR2031662
+- Software Verification Engineer - New College Grad 2027 · NVIDIA · MA — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657
+- Senior PCB Fab Supplier and Quality Engineer · NVIDIA · Remote — https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Thailand-Remote/Senior-PCB-Fab-Supplier-and-Quality-Engineer_JR2030692
+- Digital Marketing Sr. Analyst - AMER · Salesforce · IN — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Digital-Marketing-Sr-Analyst---AMER_JR372506-1
+- Senior Director, Influencer and Social Strategy · Salesforce · NY — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Senior-Director--Influencer-and-Social-Strategy_JR373320
+- Senior Analyst, Central Strategy - GPS · Salesforce · VA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Senior-Analyst--Central-Strategy---GPS_JR372170
+- Analyst, Central Strategy - GPS · Salesforce · VA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Virginia---Mclean/Analyst--Central-Strategy---GPS_JR372169
+- Business Consultant 7 · Salesforce · IL — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Illinois---Chicago/Business-Consultant-7_JR373261
+- Performance Architect, Distributed Database Systems · Salesforce · CA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Performance-Architect--Distributed-Database-Systems_JR372588
+- Principal Content Designer, Agent Experiences · Salesforce · CA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Principal-Content-Designer--Agent-Experiences_JR372837
+- Director of Product Management, Salesforce Core CRM Platform · Salesforce · CA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Director-Product-Management--Salesforce-Core-CRM-Platform_JR372497
+- Data Quality & Reliability Lead, Media Intelligence · Salesforce · WA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington---Seattle/Analyst--Media-Analytics_JR347968
+- Manager, Office of the Chief Information Security Officer (CISO) · Salesforce · CA — https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Manager--Office-of-the-Chief-Information-Security-Officer--CISO-_JR369422
+- Wind Hub Manager - Cedar Creek & Mountain Breeze (Grover, CO) · Gevernova · Remote — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Wind-Hub-Manager---Cedar-Creek---Mountain-Breeze--Grover--CO-_R5062362-1
+- Wind Hub Manager- MDC-  ( Great Falls, MT) · Gevernova · Remote — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Wind-Hub-Manager--MDC-----Great-Falls--MT-_R5062531-1
+- Wind Hub Manager TX10 (Lubbock, TX) · Gevernova · Remote — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Wind-Hub-Manager-TX10--Lubbock--TX-_R5062195-1
+- Mechanical Technician · Gevernova · Charleroi USA — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Charleroi-USA/Mechanical-Technician_R5062035-3
+- Refuel Floor Technical Director · Gevernova · Remote — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Refuel-Floor-Technical-Director_R5058329-2
+- Tooling Technician - 1st shift · Gevernova · TX — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Tooling-Technician---1st-shift_R5061838-2
+- Tooling Technician - 2nd shift · Gevernova · TX — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Tooling-Technician---2nd-shift_R5061839-2
+- Lean Manufacturing Specialist · Gevernova · TX — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Lean-Manufacturing-Specialist_R5061716-1
+- Lean Manufacturing Specialist · Gevernova · Charleroi USA — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Charleroi-USA/Lean-Manufacturing-Specialist_R5061828-1
+- Lead Services Specialist-On Site · Gevernova · TX — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Houston/Lead-Services-Specialist-On-Site_R5060972-1
+- Electro-Mechanical Test Specialist · Gevernova · Remote — https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Remote/Electro-Mechanical-Test-Specialist_R5058763-1
+- Field Marketing Specialist · Cecentertainment · MN — https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/12945-Elm-Creek-Blvd-Maple-Grove-MN/Field-Marketing-Specialist_R137772-1
+- Assistant Restaurant Manager · Cecentertainment · CA — https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/1027-Oliver-Road-Fairfield-CA/Assistant-Restaurant-Manager_R137776
+- Field Marketing Specialist · Cecentertainment · WI — https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/19125-W-Bluemound-Rd-Brookfield-WI/Field-Marketing-Specialist_R137771
+- Assistant Restaurant Manager · Cecentertainment · FL — https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/3500-Sw-College-Road-200-Ocala-FL/Assistant-Restaurant-Manager_R137775
+- Assistant Restaurant Manager · Cecentertainment · KS/MO — https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/9196-N-Skyview-Avenue-Kansas-City-MO/Assistant-Restaurant-Manager_R137691
+- Cashier - Cast Member · Cecentertainment · MA — https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/29-Mystic-View-Road-Everett-MA/Cashier---Cast-Member_R133351
+- Game Room Attendant - Cast Member · Cecentertainment · MA — https://cecentertainment.wd5.myworkdayjobs.com/CEC_Careers/job/29-Mystic-View-Road-Everett-MA/Game-Room-Attendant---Cast-Member_R132296
+- Technical Writer II · Abbott · MN — https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Minnesota---St-Paul/Technical-Writer-II_31169998-1
+- Associate Histo Technologist · Abbott · CA — https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Redwood-City--501-Galveston-Dr/Associate-Histo-Technologist_31168991-2
+- Director, Revenue Cycle · Abbott · WI — https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--5505-Endeavor-Ln/Director--Revenue-Cycle_31169403-1
+- R&D Technical Lead · Abbott · CA — https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---California---Santa-Clara/R-D-Technical-Lead_31169970-1
+- Lead Healthcare Provider (HCP) Marketing Engagement & P2P Manager · Abbott · WI — https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--5505-Endeavor-Ln/Lead-Healthcare-Provider--HCP--Marketing-Engagement---P2P-Manager_31169880-1
+- Automotive Maintenance Technician · Bridgestone · MI — https://bridgestone.wd5.myworkdayjobs.com/External/job/022306-Ann-Arbor-Arborland/Automotive-Maintenance-Technician_2026_30880-1
+- Automotive Maintenance Technician · Bridgestone · WI — https://bridgestone.wd5.myworkdayjobs.com/External/job/798152-Madison/Automotive-Maintenance-Technician_2026_30695
+- Automotive Maintenance Technician · Bridgestone · AZ — https://bridgestone.wd5.myworkdayjobs.com/External/job/011959-Scottsdale/Automotive-Maintenance-Technician_2026_30808
+- Help Desk Support Specialist · Cni · CO — https://cni.wd503.myworkdayjobs.com/CNI/job/Colorado-Springs-CO/Help-Desk-Support-Specialist_R9863
+- Administrative Support III · Cni · Remote — https://cni.wd503.myworkdayjobs.com/CNI/job/Remote/Administrative-Support-III_R9875
+- Case Resolution Coordinator · Cni · DC — https://cni.wd503.myworkdayjobs.com/CNI/job/Washington-DC/Case-Resolution-Coordinator_R9871
+- Regulatory Compliance Support · Cni · NY — https://cni.wd503.myworkdayjobs.com/CNI/job/New-York-NY/Regulatory-Compliance-Support_R9869-1
+- Mortgage Clerk · Cni · MO — https://cni.wd503.myworkdayjobs.com/CNI/job/St-Louis-MO/Mortgage-Clerk_R9859
+- Electronics Equipment Technician II · Cni · OK — https://cni.wd503.myworkdayjobs.com/CNI/job/Oklahoma-City-OK/Electronics-Equipment-Technician-II_R9850
+- Project Coordinator III · Cni · MD — https://cni.wd503.myworkdayjobs.com/CNI/job/Silver-Spring-MD/Project-Coordinator-III_R9854
+- Inbound Help Desk Technician · Cni · OK — https://cni.wd503.myworkdayjobs.com/CNI/job/Oklahoma-City-OK/Computer-Operator-I_R9852
+- Commercial and Credit Intern · Busey · IL — https://busey.wd503.myworkdayjobs.com/busey/job/Champaign-IL---115-N-Neil-St/Commercial-and-Credit-Intern_JR102779
+- Expedited Underwriter · Busey · MO — https://busey.wd503.myworkdayjobs.com/busey/job/Kansas-City-MO---4622-Pennsylvania-Avenue/Expedited-Underwriter_JR102773
+- Relationship Banker II | Clayton · Busey · MO — https://busey.wd503.myworkdayjobs.com/busey/job/Clayton-MO---190-Carondelet-Plaza/Relationship-Banker-II---Clayton_JR102772
+- Relationship Banker Float | Denver Market · Busey · CO — https://busey.wd503.myworkdayjobs.com/busey/job/Denver-CO---4582-S-Ulster-Street/Relationship-Banker-Float---Denver-Market_JR102768-1
+- Lockbox Remittance Specialist · Busey · MO — https://busey.wd503.myworkdayjobs.com/busey/job/Creve-Coeur-MO---1-Insurance-Center-Plaza/Lockbox-Remittance-Specialist_JR102766-2
+- Senior Relationship Banker | SPC/Champaign · Busey · IL — https://busey.wd503.myworkdayjobs.com/busey/job/Champaign-IL---2011-W-Springfield-Ave/Senior-Relationship-Banker_JR102757
+- Relationship Banker II | Pines/Urbana · Busey · IL — https://busey.wd503.myworkdayjobs.com/busey/job/Urbana-IL---2710-S-Philo-Road/Relationship-Banker-II---Pines-Urbana_JR102756
+- Teller | SPC/Champaign · Busey · IL — https://busey.wd503.myworkdayjobs.com/busey/job/Champaign-IL---2011-W-Springfield-Ave/Teller---SPC-Champaign_JR102755
+- Relationship Banker II | South Grand/St. Louis, MO · Busey · MO — https://busey.wd503.myworkdayjobs.com/busey/job/St-Louis-MO---3760-South-Grand-Blvd/Relationship-Banker-II---South-Grand-St-Louis--MO_JR102759
+- Network Engineer 4 · Capitalone · IL — https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Chicago-IL/Network-Engineer-4_R1007411-1
+- Full Time Branch Ambassador - Dundalk · Capitalone · MD — https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Dundalk-MD/Full-Time-Branch-Ambassador---Dundalk_R1003670-1
+- Director, Project Management · Capitalone · VA — https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Director--Project-Management_R1007639-1
+- Nursing Assistant - EHD Inpatient Rehab · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Duluth-MN/Nursing-Assistant---EHD-Inpatient-Rehab_R085751
+- Department Coordinator - Behavioral Health · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Detroit-Lakes-MN/Department-Coordinator---Behavioral-Health_R086341
+- Patient Scheduler I · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Fargo-ND/Patient-Scheduler-I_R086367
+- Patient Access Representative · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Fargo-ND/Patient-Access-Representative_R086421
+- Administrative Assistant · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Park-Rapids-MN/Administrative-Assistant_R086438
+- Clinical Assistant (LPN/CMA) - Ambulatory Cardiology · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Virginia-MN/Clinical-Assistant--LPN-CMA----Ambulatory-Cardiology_R085978
+- PHYSICIAN - Interventional Radiology - Duluth, MN · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Duluth-MN/PHYSICIAN---Interventional-Radiology---Duluth--MN_R086731-1
+- Chaplain I, II or Masters (casual hours) · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Brainerd-MN/Chaplain-I--II-or-Masters--casual-hours-_R085698
+- LPN or Medical Assistant - 24 hours Weekly - OB Clinic · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Fargo-ND/LPN-or-Medical-Assistant---24-hours-Weekly---OB-Clinic_R086730
+- Telesitter (Onsite) · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Duluth-MN/Telesitter--Onsite-_R086657
+- LPN or Certified Medical Assistant - Orthopedics · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Baxter-MN/LPN-or-Certified-Medical-Assistant---Orthopedics_R082694
+- Registered Nurse (RN) - Home Health · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Duluth-MN/Registered-Nurse--RN----Home-Health_R086717
+- LPN or Certified Medical Assistant (CMA) - Podiatry · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Baxter-MN/LPN-or-Medical-Assistant--CMA----Brainerd-Podiatry-Clinic_R085588
+- Registered Nurse (RN) Supervisor - Acute Care - Emergency Department · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Deer-River-MN/Registered-Nurse--RN--Supervisor---Acute-Care---Emergency-Department_R086222-1
+- Registered Nurse (RN) Supervisor - Acute Care - Med/Surg · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Deer-River-MN/Registered-Nurse--RN--Supervisor---Acute-Care---Med-Surg_R086221
+- RN Patient Flow Coordinator- 12 Hr Shifts · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Duluth-MN/RN-Patient-Flow-Coordinator--12-Hr-Shifts_R086392
+- RN Patient Flow Coordinator-8 hr shifts · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Duluth-MN/RN-Patient-Flow-Coordinator-8-hr-shifts_R086368
+- Sleep Tech (0.9 FTE - Straight Nights) · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Fargo-ND/Sleep-Tech--09-FTE---Straight-Nights-_R086584
+- Registered Nurse (RN) Float Pool (Straight Nights) · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Brainerd-MN/Registered-Nurse--RN--Float-Pool--Straight-Nights-_R085138-1
+- Emergency Medical Technician · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Detroit-Lakes-MN/Emergency-Medical-Technician_R086254
+- Coding Supervisor · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Fargo-ND/Coding-Supervisor_R086609
+- Certified Ophthalic Assistant · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Duluth-MN/Certified-Ophthalic-Assistant_R086458
+- Paid Training - CNA Student (Casual/PRN) - Long Term Care · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/essentia_health/job/Detroit-Lakes-MN/Paid-Training---CNA-Student--Casual-PRN----Long-Term-Care_R081433
+- Medical Assistant II - Medicine Multispecialty Center - Sunset Hills · Wustl · MO — https://wustl.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Medical-Assistant-II---Medicine-Multispecialty-Center---Sunset-Hills_JR95845
+- Medical Assistant II - WUCA WU Care · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Medical-Assistant-II---WUCA-WU-Care_JR99363
+- Patient Billing/Services Representative II - Neurology · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Patient-Billing-Services-Representative-II---Neurology_JR99370
+- Patient Care Associate II - Faculty Practice Plan · Wustl · MO — https://wustl.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Patient-Care-Associate-II---Faculty-Practice-Plan_JR99357
+- Marketing Content Specialist (Hybrid) - Siteman Cancer Center · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Marketing-Content-Specialist--Hybrid----Siteman-Cancer-Center_JR95848
+- Nurse Practitioner or Physician Assistant - Surgical Oncology (Breast, Endocrine and Melanoma) · Wustl · MO — https://wustl.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Nurse-Practitioner-or-Physician-Assistant---Surgical-Oncology--Breast--Endocrine-and-Melanoma-_JR99349
+- Nurse Practitioner or Physician Assistant - Plastic Surgery · Wustl · MO — https://wustl.wd1.myworkdayjobs.com/External/job/Town-and-Country-MO/Nurse-Practitioner-or-Physician-Assistant---Plastic-Surgery_JR99326
+- Staff Scientist - Infectious Diseases · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Staff-Scientist---Infectious-Diseases_JR99324
+- Senior Scientist - Gastroenterology/Hepatology · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Senior-Scientist---Gastroenterology-Hepatology_JR99322
+- Staff Scientist - Otolaryngology · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Staff-Scientist---Otolaryngology_JR99332-1
+- Deputy Director - Neurology · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Deputy-Director---Neurology_JR99316
+- Senior Grants Specialist - Center for Genome Sciences · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Senior-Grants-Specialist---Center-for-Genome-Sciences_JR99329
+- Athletic Trainer Clinical - Orthopedic Surgery · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Medical-Campus/Athletic-Trainer-Clinical---Orthopedic-Surgery_JR98909
+- Residential Community Director (Time-limited) - Residential Life · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Danforth-Campus/Residential-Community-Director--Time-limited----Residential-Life_JR98837
+- Massage Therapist (Part-Time) - Student Success · Wustl · DC/WA — https://wustl.wd1.myworkdayjobs.com/External/job/Washington-University-Danforth-Campus/Massage-Therapist--Part-Time----Student-Success_JR98789
+- Global Marketing Partner · Ingrammicro · CA — https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Irvine-CA-United-States-of-America/Global-Marketing-Partner_R-118805
+- Vendor Business Manager - HPE Networking · Ingrammicro · NY — https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Buffalo-NY-United-States-of-America/Vendor-Business-Manager---HPE-Networking_R-118192
+- Customer Experience Representative · Ingrammicro · NY — https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Buffalo-NY-United-States-of-America/Customer-Experience-Representative_R-117887
+- Credit & Risk Specialist · Ingrammicro · NY — https://ingrammicro.wd5.myworkdayjobs.com/IngramMicro/job/Buffalo-NY-United-States-of-America/Associate-Credit-Development-Manager_R-118344
+- Software Development Engineer II, New Markets · Remitly · WA — https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--New-Markets_R_107142
+- Senior Manager, Accounting · Remitly · WA — https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Senior-Manager--Accounting_R_107293
+- Software Development Engineer II, Regional Experience · Remitly · WA — https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Seattle-Washington-United-States/Software-Development-Engineer-II--Regional-Experience_R_107141
+- Principal, Partner Relationship Manager, Global Card · Remitly · VA — https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Arlington-Virginia-United-States/Principal--Partner-Relationship-Manager--Global-Card_R_107235
+- Assessments Grading Manager · Ghc · Remote — https://ghc.wd1.myworkdayjobs.com/Kaplan_Careers/job/RemoteNationwide-USA/Assessments-Grading-Manager_JR260534
+- Adjunct Faculty, General Education · Ghc · Remote — https://ghc.wd1.myworkdayjobs.com/Kaplan_Careers/job/RemoteNationwide-USA/Adjunct-Faculty--General-Education_JR260457
+- Abstractor · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Esko-MN/Abstractor_R084620-1
+- Security Officer - Evening/Night Shift - Brainerd · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Brainerd-MN/Security-Officer---32hrs-week---Brainerd_R085526
+- Patient Access Representative - Casual · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Duluth-MN/Patient-Access-Representative---Casual_R086416
+- Registered Nurse (RN) - ICU - Full Time · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Detroit-Lakes-MN/Registered-Nurse--RN----ICU---Full-Time_R083173
+- Patient Access Supervisor · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Duluth-MN/Patient-Access-Supervisor_R086527
+- Clinic Manager - Occupational Health · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Fargo-ND/Clinic-Manager---Occupational-Health_R085425-1
+- Pathologists' Assistant · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Duluth-MN/Pathologists--Assistant_R086353
+- Nursing Assistant (NA) - Float Team - Part Time Evenings · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Fargo-ND/Nursing-Assistant---Float-Team---Part-Time-Evenings_R084717
+- Patient Service Rep Radiology · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Fargo-ND/Patient-Service-Rep-Radiology_R086400
+- Patient Scheduler - Radiology (40 Hours/Week) · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Fargo-ND/Patient-Scheduler---Radiology--40-Hours-Week-_R086409
+- LPN - Licensed Practical Nurse (Full Time Days) - OB Clinic · Essentiahealth · ND — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Fargo-ND/LPN---Licensed-Practical-Nurse--Full-Time-Days----OB-Clinic_R086529-1
+- Surgical Tech - Full Time - Day Shift · Essentiahealth · MN — https://essentiahealth.wd1.myworkdayjobs.com/Essentia_Health/job/Duluth-MN/Surgical-Tech---Full-Time---Day-Shift_R086653
+- Medical Assistant - Napoleon, OH (40 hours Weekly with Benefits and PTO) · Marathonhealth · OH — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/OH-Napoleon/Medical-Assistant---Napoleon--OH--40-hours-Weekly-with-Benefits-and-PTO-_JR109551
+- Medical Assistant - Fort Wayne, IN · Marathonhealth · IN — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/IN-Fort-Wayne/Medical-Assistant---Fort-Wayne--IN_JR109399
+- Medical Assistant - Tavares, FL - 32 hours Weekly · Marathonhealth · FL — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/FL-Tavares/Medical-Assistant---Tavares--FL---32-hours-Weekly_JR109528
+- Rad Tech-(32 hours per week with Full Benefits) Port St. Lucie, FL · Marathonhealth · FL — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/FL-Port-St-Lucie/Rad-Tech--32-hours-per-week-with-Full-Benefits--Port-St-Lucie--FL_JR109498
+- Nurse Practitioner · Marathonhealth · OH — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/OH-Mason/Nurse-Practitioner_JR109522
+- Family Physician - Richmond, VA · Marathonhealth · VA — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/VA-Richmond/Family-Physician---Richmond--VA_JR109583-1
+- Medical Assistant - Sheffield Village, OH · Marathonhealth · OH — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/OH-Sheffield-Village/Medical-Assistant---Sheffield-Village--OH_JR109569
+- PRN Occupational Wellness Specialist - Lawton, OK · Marathonhealth · OK — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/OK-Lawton/PRN-Occupational-Wellness-Specialist---Lawton--OK_JR109090
+- Mental Health Provider - Indianapolis, IN · Marathonhealth · IN — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/IN-Indianapolis/Mental-Health-Provider---Indianapolis--IN_JR109555
+- Nurse Practitioner · Marathonhealth · TX — https://marathonhealth.wd501.myworkdayjobs.com/Marathon-Health-Careers/job/TX-Lewisville/Nurse-Practitioner_JR109547
+- Vans: Manager, Retail Marketing · Vfc · CA — https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--California--Costa-Mesa-HQ---VAN/Vans--Manager--Retail-Marketing_R-20261106-0030-1
+- The North Face: Supervisor - Woodbury · Vfc · NY — https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-York--Central-Valley-064---TNF/The-North-Face--Supervisor---Woodbury_R-20261218-0014-1
+- The North Face: Supervisor - Garden State Plaza · Vfc · NJ — https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--New-Jersey--Paramus-510---TNF/The-North-Face--Supervisor---Garden-State-Plaza_R-20261218-0012-1
+- The North Face: Supervisor - Pismo Beach Premium Outlets · Vfc · CA — https://vfc.wd5.myworkdayjobs.com/vfc_careers/job/USCA--USA--California--Pismo-Beach-336---TNF/The-North-Face--Supervisor---Prismo-Beach-Premium-Outlets_R-20261201-0045-1
+- Turning Machinist, 2nd Shift · Marmon · TX — https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Addison-TX/Turning-Machinist--2nd-Shift_JR0000047645
+- Consumer Lending Supervisor · Marmon · OH — https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Westlake-OH/Consumer-Lending-Supervisor_JR0000045049
+- Parts & Warehouse Specialist · Marmon · AL — https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Springville-AL/Parts---Warehouse-Specialist_JR0000047635
+- EHS Coordinator - 2nd Shift · Marmon · IA — https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Oelwein-IA/EHS-Coordinator---2nd-Shift_JR0000045277
+- Industrial Blaster · Marmon · LA — https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Alexandria-LA/Industrial-Blaster_JR0000047629
+- Railcar Repair Technician · Marmon · OK — https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Claremore-OK/Railcar-Repair-Technician_JR0000045553
 
 </details>
 
-> 已剔除疑似幽灵岗位 6232 个（挂满 90 天未撤，不进索引）。想检视被剔除的：`node scripts/scrape.mjs --keep-ghosts`
+> 已剔除疑似幽灵岗位 6231 个（挂满 90 天未撤，不进索引）。想检视被剔除的：`node scripts/scrape.mjs --keep-ghosts`
 
 ## ⚠️ 抓取异常
 
@@ -292,27 +292,26 @@
 - greenhouse:iterable: token 无效（404），请到该公司 careers 页确认
 - greenhouse:apolloio: token 无效（404），请到该公司 careers 页确认
 - greenhouse:postman: token 无效（404），请到该公司 careers 页确认
-- greenhouse:mindbody: token 无效（404），请到该公司 careers 页确认
 - greenhouse:classpass: token 无效（404），请到该公司 careers 页确认
+- greenhouse:mindbody: token 无效（404），请到该公司 careers 页确认
 - greenhouse:abnormalsecurity: token 无效（404），请到该公司 careers 页确认
 - greenhouse:underdogfantasy: token 无效（404），请到该公司 careers 页确认
 - greenhouse:udemy: token 无效（404），请到该公司 careers 页确认
 - recruitee:coursera: token 无效（404），请到该公司 careers 页确认
-- workday:nvidia|NVIDIAExternalCareerSite|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:intel|External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:micron|External|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:analogdevices|External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:synchronyfinancial|careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:analogdevices|External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:travelers|External|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:cigna|CignaCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:humana|Humana_External_Career_Site|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:pfizer|PfizerCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:amgen|careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:regeneron|careers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:cigna|CignaCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:chipotle|ChipotleCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:cvshealth|CVS_Health_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:cisco|Cisco_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:workday|Workday|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:pfizer|PfizerCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:cvshealth|CVS_Health_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:accenture|AccentureCareers|wd103: 被拦截 (429) —— 降低频率或换 IP
 - greenhouse:slingshotaerospace: token 无效（404），请到该公司 careers 页确认
 - greenhouse:actpowerservices: token 无效（404），请到该公司 careers 页确认
@@ -325,8 +324,8 @@
 - greenhouse:7shifts: token 无效（404），请到该公司 careers 页确认
 - greenhouse:alt: token 无效（404），请到该公司 careers 页确认
 - greenhouse:amenitiz: token 无效（404），请到该公司 careers 页确认
-- greenhouse:headoutcareers: token 无效（404），请到该公司 careers 页确认
 - greenhouse:xai: token 无效（404），请到该公司 careers 页确认
+- greenhouse:headoutcareers: token 无效（404），请到该公司 careers 页确认
 - greenhouse:skyscanner: token 无效（404），请到该公司 careers 页确认
 - greenhouse:supernal: token 无效（404），请到该公司 careers 页确认
 - greenhouse:amount: token 无效（404），请到该公司 careers 页确认
@@ -339,6 +338,8 @@
 - greenhouse:liberate: token 无效（404），请到该公司 careers 页确认
 - greenhouse:manychat: token 无效（404），请到该公司 careers 页确认
 - greenhouse:parloa: token 无效（404），请到该公司 careers 页确认
+- ashby:AlephAlpha: 上次 5 个岗位，这次 0 个 —— 疑似接口变更
+- ashby:character: 上次 10 个岗位，这次 0 个 —— 疑似接口变更
 - ashby:arch.co: token 无效（404），请到该公司 careers 页确认
 - ashby:commonroom: token 无效（404），请到该公司 careers 页确认
 - ashby:boam: token 无效（404），请到该公司 careers 页确认
@@ -363,281 +364,255 @@
 - workable:blockchain-climate-institute: token 无效（404），请到该公司 careers 页确认
 - workable:coldquanta: token 无效（404），请到该公司 careers 页确认
 - workable:blueprint-bryanjohnson: token 无效（404），请到该公司 careers 页确认
-- smartrecruiters:JulhietSterwen: 上次 6 个岗位，这次 0 个 —— 疑似接口变更
-- smartrecruiters:Gameloft: 上次 14 个岗位，这次 0 个 —— 疑似接口变更
+- workable:bnberry: 上次 11 个岗位，这次 0 个 —— 疑似接口变更
 - smartrecruiters:CHECK24: HTTP 401
 - recruitee:frisbii: token 无效（404），请到该公司 careers 页确认
+- recruitee:eurosparcareers: rate limited (429)
+- recruitee:paragongermany: rate limited (429)
 - recruitee:constellr: token 无效（404），请到该公司 careers 页确认
 - recruitee:epicdata: HTTP 403
 - recruitee:vpteam: token 无效（404），请到该公司 careers 页确认
 - recruitee:wonderkind: token 无效（404），请到该公司 careers 页确认
 - recruitee:mavienextgmbh: token 无效（404），请到该公司 careers 页确认
-- workday:gevernova|Vernova_ExternalSite|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:jj|JJ|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:global|globalpartnerscareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:msd|SearchJobs|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:cecentertainment|CEC_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:abbott|abbottcareers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:bridgestone|External|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:ur|URcareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:catalent|External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:sanofi|SanofiCareers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:novartis|Novartis_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:carmax|External|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:2020companies|External_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:rrhs|RRH|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:uline|Uline_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:mymvw|MVW|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:msd|SearchJobs|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:mcgill|mcgill_careers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:ur|URcareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:ag|Airbus|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:synechron|SynechronCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:carmax|External|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:catalent|External|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:2020companies|External_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:uline|Uline_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:rrhs|RRH|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:mymvw|MVW|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:rockwoolgroup|ROCKWOOL|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:cat|CaterpillarCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:worldvision|WorldVisionInternational|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:cardinalhealth|EXT|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:synechron|SynechronCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:uottawa|uOttawa_External_Career_Site|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:strideinc|SK|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:absa|ABSAcareersite|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:crowdstrike|crowdstrikecareers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:cardinalhealth|EXT|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:ghr|Lateral-US|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:rockwoolgroup|ROCKWOOL|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:jll|jllcareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:hitachi|hitachi|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:cox|Cox_External_Career_Site_1|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:agilent|Agilent_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:medtronic|MedtronicCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:jll|jllcareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:generalmotors|Careers_GM|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:uottawa|uOttawa_External_Career_Site|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:absa|ABSAcareersite|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:medtronic|MedtronicCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:fiserv|EXT|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:mymvw|HVOCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:stryker|StrykerCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:uq|uqcareers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:cw|External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:labcorp|External|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:utaustin|UTstaff|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:aero|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:comcast|Comcast_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:utaustin|UTstaff|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:fhi|FHI_360_External_Career_Portal|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:michelinhr|Michelin|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:adobe|external_experienced|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:neurocrine|Neurocrinecareers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:uq|uqcareers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:cigna|cignacareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:alcon|careers_alcon|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:meijer|Meijer_Stores_Hourly|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:mydpr|11212017|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:meijer|Meijer_Stores_Hourly|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:unhcr|External|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:acciona|ACCIONA_Employment_Channel|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:theapexgroup|apexgroupcareers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:relx|RiskSolutions|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:brookfield|brookfield|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:michelinhr|Michelin|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:marvell|MarvellCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:illumina|illumina-careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:disney|disneycareer|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:unhcr|External|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:acciona|ACCIONA_Employment_Channel|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:zillow|Zillow_Group_External|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:theapexgroup|apexgroupcareers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:gapinc|GAPINC|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:relx|RiskSolutions|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:ms|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:usbank|US_Bank_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:uasys|UASYS|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:tamus|TAMU_External|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:vanguard|vanguard_external|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:stord|Stord_External_Career|wd503: 被拦截 (429) —— 降低频率或换 IP
-- workday:bristolmyerssquibb|BMS|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:cni|CNI|wd503: 被拦截 (429) —— 降低频率或换 IP
+- workday:puma|Jobs_at_Puma|wd502: 被拦截 (429) —— 降低频率或换 IP
+- workday:zillow|Zillow_Group_External|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:gapinc|GAPINC|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:novartis|Internal_Careers_for_Acquired_Entities|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:uasys|UASYS|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:vanguard|vanguard_external|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:tamus|TAMU_External|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:bristolmyerssquibb|BMS|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:manulife|MFCJH_Jobs|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:norgesgruppen|karriere|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:td|TD_Bank_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:atriumhospitality|AtriumHospitality|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:ghc|AHN_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:campbellsoup|ExternalCareers_GlobalSite|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:dickssportinggoods|DSG|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:atriumhospitality|AtriumHospitality|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:airproducts|AP0001|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:manulife|MFCJH_Jobs|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:norgesgruppen|karriere|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:iqvia|IQVIA|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:ffive|f5jobs|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:td|TD_Bank_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:weir|Weir_External_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:oldmutual|Old_Mutual_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:akumincorp|akumincareers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:busey|busey|wd503: 被拦截 (429) —— 降低频率或换 IP
-- workday:essentiahealth|Essentia_Health|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:uchicago|External|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:ffive|f5jobs|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:iqvia|IQVIA|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:maersk|Maersk_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:cornell|CCECareerPage|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:essentiahealth|essentia_health|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:sec|Samsung_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:justfab|fabletics|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:akumincorp|akumincareers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:adient|External|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:uchicago|External|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:pwc|Global_Experienced_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:cornell|CCECareerPage|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:norconsult|Norconsult_Career_Site|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:advanceauto|AdvanceExternalCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:pnc|External|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:adient|External|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:wustl|External|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:tempus|Tempus_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:pwc|Global_Experienced_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:norconsult|Norconsult_Career_Site|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:justfab|fabletics|wd1: HTTP 422
 - workday:globalhr|REC_RTX_Ext_Gateway|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:tempus|Tempus_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:philips|jobs-and-careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:cmu|CMU|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:blueorigin|BlueOrigin|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:ingrammicro|IngramMicro|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:philips|jobs-and-careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:highmarkhealth|highmark|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:remitly|Remitly_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:lsu|LSU|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:harriscomputer|1|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:kiongroup|KIONGroup|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:lsu|LSU|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:aia|AIA-Digital|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:allstate|allstate_careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:gsknch|GSKCareers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:mastercard|CorporateCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:trafigura|Puma_Energy_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:cecentertainment|Peter_Piper_Pizza_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:nvidia|nvidiaexternalcareersite|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:wgu|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:kyndryl|KyndrylProfessionalCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:nvidia|nvidiaexternalcareersite|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:cecentertainment|Peter_Piper_Pizza_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:wgu|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:aah|External|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:icf|ICFExternal_Career_Site|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:kbr|KBR_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:trellix|EnterpriseCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:myhrabc|Global|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:livenation|LNExternalSite|wd503: 被拦截 (429) —— 降低频率或换 IP
-- workday:ghc|Kaplan_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:ensemblehp|EnsembleHealthPartnersCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:valeo|valeo_jobs|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:kbr|KBR_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:icf|ICFExternal_Career_Site|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:aalto|aalto|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:theirc|External_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:valeo|valeo_jobs|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:trellix|EnterpriseCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:livenation|LNExternalSite|wd503: 被拦截 (429) —— 降低频率或换 IP
 - workday:usfoods|usfoodscareersExternal|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:theirc|External_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:ensemblehp|EnsembleHealthPartnersCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:emerysapp|ESS|wd501: 被拦截 (429) —— 降低频率或换 IP
-- workday:ghc|CSI_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:alkegen|alkegen|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:marathonhealth|Marathon-Health-Careers|wd501: 被拦截 (429) —— 降低频率或换 IP
-- workday:csl|CSL_External|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:elevancehealth|ANT|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:aggreko|Aggreko_Careers_1|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:fedex|FXE-EU_External|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:csl|CSL_External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:absa|NBC_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:leidos|External|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:lithia|LithiaCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:elevancehealth|ANT|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:trendmicro|External|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:isu|IowaStateJobs|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:allstate|Agent|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:amerivet|Amerivet|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:fedex|FXE-EU_External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:juliusbaer|External|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:leidos|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:myview|sdm_careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:rochester|UR_Staff|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:safeguardglobal|External_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:allstate|Agent|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:lithia|LithiaCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:isu|IowaStateJobs|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:amerivet|Amerivet|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:shell|ShellCareers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:rochester|UR_Staff|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:gensler|genslercareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:cloudera|External_Career|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:devoted|Devoted|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:guidehouse|External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:gatesfoundation|Gates|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:allegion|Manufacturing_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:guidehouse|External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:massgeneralbrigham|MGBExternal|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:rb|FRS|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:townepark|ext|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:entrust|EntrustCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:santander|SantanderCareers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:allegion|Manufacturing_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:rb|FRS|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:cnx|external_global|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:arienscompany|External|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:townepark|ext|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:tieto|Tieto_Careers_External_Site|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:entrust|EntrustCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:arienscompany|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:polaris|PolarisJobs|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:cmu|SEI|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:marmon|Marmon_Careers|wd501: 被拦截 (429) —— 降低频率或换 IP
-- workday:gdit|External_Career_Site|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:kantonsspitalbaden|ksb-careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:sok|S-ryhman-avoimet-tyopaikat|wd502: 被拦截 (429) —— 降低频率或换 IP
-- workday:gsk|GSKCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:gdit|External_Career_Site|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:cmu|SEI|wd5: HTTP 422
 - workday:hp|ExternalCareerSite|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:ia|Professional|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:uasys|UAMS_All_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:abbott|abbottcareers2|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:draftkings|DraftKings|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:sok|S-ryhman-avoimet-tyopaikat|wd502: HTTP 500
 - workday:quickenloans|rocket_careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:hfecorp|palace_jobs|wd503: 被拦截 (429) —— 降低频率或换 IP
-- workday:ia|Professional|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:globusmedical|GMED_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:jabil|Jabil_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:usaa|USAAJOBSWD|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:globusmedical|GMED_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:a1group|A1_Jobs_bg|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:gobeacon|beaconmobilitycareers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:unisys|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:bakerhughes|BakerHughes|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:pg|1000|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:proofpoint|proofpointcareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:globalfoundries|External|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:a1group|A1_Jobs_bg|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:umd|UMCP|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:skechers|One-career-site|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:vfc|vfc_careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:wexinc|WEXInc|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:pwc|Global_Campus_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:relx|LexisNexisLegal|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:wexinc|WEXInc|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:wonder|WG|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:centene|Centene_External|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:meredith|EXT|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:zoom|Zoom|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:meredith|EXT|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:umiami|UMCareerStaff|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:relx|LexisNexisLegal|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:iheartmedia|External_iHM|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:usc|ExternalUSCCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:thehartford|Careers_External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:denver|CCD-denver-denvergov-CSC_Jobs-Civil_service_jobs-Police_Jobs-Fire_Jobs|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:tsys|TSYS|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:uhaul|UhaulJobs|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:wk|External|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:adtran|ADTRAN|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:gartner|EXT|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:wmeimg|WME|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:uhaul|UhaulJobs|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:levistraussandco|External|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:tamus|AgriLife_Extension_External|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:adtran|ADTRAN|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:wmeimg|WME|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:justfab|savagex|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:tamus|AgriLife_Extension_External|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:relx|relx|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:umusic|UMGUS|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:collectorsuniverse|collectors|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:resmed|ResMed_External_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:collectorsuniverse|collectors|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:freseniusmedicalcare|fme|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:hpe|Jobsathpe|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:imf|IMF|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:freseniusmedicalcare|fme|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:nngroup|WDExternal|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:keybank|External_Career_Site|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:meijer|Meijer_Stores_Leadership|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:dxctechnology|DXCJobs|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:kpluss|Career-KplusS|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:gilead|gileadcareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:roche|roche-ext|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:thermofisher|ThermoFisherCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:roche|roche-ext|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:epicorsoftware|epicorjobs|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:smithnephew|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:icon|broadbean_external|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:simpro|Simpro_External_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:thomsonreuters|External_Career_Site|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:lgt|lgtcurrentvacancies|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:mcgill|McGill_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:redbulltechnology|RB_Racing|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:mcgill|McGill_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:compassion|CompassionCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:hshs|hshscareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:a1group|A1_Jobs|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:franklintempleton|Primary-External-1|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:iberdrola|Iberdrola|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:mars|External|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:swarovski|swarovski|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:reddyice|ReddyIceExternal|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:miele|miele-jobs|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:franklintempleton|Primary-External-1|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:sandvik|sandvik-jobs|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:teamwass|WassermanCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:saputo|Saputo_External_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:reddyice|ReddyIceExternal|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:cmu|cmu|wd5: HTTP 422
+- workday:unilever|Unilever_Experienced_Professionals|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:saputo|Saputo_External_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:teamwass|WassermanCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:ferguson|Ferguson_Experienced|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:invesco|IVZ|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:umgc|UMGC_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:vumc|vumccareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:unilever|Unilever_Experienced_Professionals|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:jcrew|JCrewCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:pladis|pladis_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:rmit|RMIT_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:rollsroyce|professional|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:agilent|Agilent_Student_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:gdit|external_career_site|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:languageline|LLS_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:michaels|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:nexstar|nexstar|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:tysonfoods|TSN|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:caresource|CareSource|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:uofl|UofLCareerSite|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:mckesson|External_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:agoc|External|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:athene|Apollo_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:brown|staff-careers-brown|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:jj|NonCompetetiveHiring|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:mckesson|External_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:liveramp|LiveRampCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:transunion|TransUnion|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:washpost|washingtonpostcareers|wd5: 被拦截 (429) —— 降低频率或换 IP
@@ -651,12 +626,12 @@
 - workday:recoveryfocus|Recovery_Focus_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:repsol|Repsol|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:allegion|careers_SimonsVoss|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:rsllc|rsllc|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:zoll|zollmedicalcorp|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:gehc|GEHC_ExternalSite|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:ucar|UCAR_Careers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:zoll|zollmedicalcorp|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:dowjones|New_York_Post_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:fau|FAU|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:rsllc|rsllc|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:wmg|WMGUS|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:agcbio|agcbio_careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:csgi|CSGCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
@@ -665,55 +640,53 @@
 - workday:gn|GN-Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:progyny|progyny|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:zoll|ZOLLMedicalCorp|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:cvshealth|cvs_health_careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:ghc|Framebridge_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:cvshealth|cvs_health_careers|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:wisconsin|UW_Madison|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:acxiomllc|AcxiomCHN|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:ensemblehp|ensemblehealthpartnerscareers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:meijer|Meijer|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:mtb|MTB|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:scm|DaviesNorthAmerica|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:cpsi|CPSI|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:waystar|Waystar|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:scm|DaviesNorthAmerica|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:fronius|Job_Board|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:sunlife|Experienced-Jobs|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:djeholdings|edelman-careers-E200|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:rocket|rocket_careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:teliacompany|Telia_careers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:djeholdings|edelman-careers-E200|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:weforum|Forum_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:troweprice|TRowePrice|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:dexcom|Dexcom|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:genesys|Genesys|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:rocket|rocket_careers|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:cityblockhealth|CityblockExternalCareerSite|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:genesys|Genesys|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:gi|Global_Infrastructure|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:dexcom|Dexcom|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:golimitless|Staff_External_career_site|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:macfound|MAC_FOUND_EXT_CAREERS|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:mavenir|Mavenir_Careers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:macfound|MAC_FOUND_EXT_CAREERS|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:lonza|Lonza_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:myview|loblaw_careers|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:richardson|Richardson_Our_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:rbc|RBCEARLYTALENT1|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:curriculumassociates|External|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:richardson|Richardson_Our_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:etch|ETCH|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:roche|ROG-A2O-GENE|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:springernature|SpringerNatureCareers|wd3: 被拦截 (429) —— 降低频率或换 IP
-- workday:jeffersonhealth|ThomasJeffersonExternal|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:audubon|Audubon|wd503: 被拦截 (429) —— 降低频率或换 IP
 - workday:miamioh|miamioh-faculty|wd5: 被拦截 (429) —— 降低频率或换 IP
+- workday:jeffersonhealth|ThomasJeffersonExternal|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:miamioh|miamioh-staff|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:medable|explore-career-opportunities|wd503: 被拦截 (429) —— 降低频率或换 IP
+- workday:audubon|Audubon|wd503: 被拦截 (429) —— 降低频率或换 IP
 - workday:cornell|CornellCareerPage|wd1: 被拦截 (429) —— 降低频率或换 IP
-- workday:ghc|Kaplan_Teach|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:springernature|SpringerNatureCareers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:costar|CoStarCareers|wd1: 被拦截 (429) —— 降低频率或换 IP
+- workday:ghc|Kaplan_Teach|wd1: 被拦截 (429) —— 降低频率或换 IP
 - workday:grpr|parques_reunidos|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:lbg|LBG_Careers|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:nutreco|Nutreco_External|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:zeissgroup|External|wd3: 被拦截 (429) —— 降低频率或换 IP
 - workday:chevron|ExternalCareerSite_Private|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:lnw|LightWonderExternalCareers|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:ri|RI|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:rand|External_Career_Site|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:zeissgroup|External|wd3: 被拦截 (429) —— 降低频率或换 IP
+- workday:ri|RI|wd5: 被拦截 (429) —— 降低频率或换 IP
 - workday:smithcollege|smithcollege|wd5: 被拦截 (429) —— 降低频率或换 IP
-- workday:emerysapp|RUM|wd501: 被拦截 (429) —— 降低频率或换 IP
 - workday:wri|WRI_India|wd501: 被拦截 (429) —— 降低频率或换 IP
 - workday:davita|DKC_External|wd1: 被拦截 (429) —— 降低频率或换 IP
